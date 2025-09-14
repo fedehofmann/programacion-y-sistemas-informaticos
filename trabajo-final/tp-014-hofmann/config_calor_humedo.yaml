@@ -1,0 +1,6 @@
+entrada:
+  archivo_datos: "datos.csv"
+
+salida:
+  puntos_minuto: 10
+  nombre_archivo: "resultados/calor_humedo.csv"

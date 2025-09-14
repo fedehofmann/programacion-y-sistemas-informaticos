@@ -1,0 +1,7 @@
+entrada:
+  archivo_datos: "datos.csv"
+
+salida:
+  puntos_minuto: 1
+  nombre_archivo: "condicion_promedio.csv"
+

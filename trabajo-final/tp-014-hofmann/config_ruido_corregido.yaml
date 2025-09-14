@@ -1,0 +1,6 @@
+entrada:
+  archivo_datos: "datos.csv"
+
+salida:
+  puntos_minuto: 12
+  nombre_archivo: "resultados/ruido_corregido.csv"
